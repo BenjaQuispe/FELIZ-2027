@@ -1,0 +1,15 @@
+{
+  "ajustes": {
+    "transicion_ms": 3500,
+    "primera_pausa_ms": 1000,
+    "pausa_entre_lineas_ms": 1200,
+    "pausa_entre_palabras_ms": 90,
+    "duracion_linea_ms": 1800,
+    "pausa_entre_parrafos_ms": 800
+  },
+  "saludo": "🎉 ¡Feliz Año Nuevo 2027! ✨",
+  "parrafos": [
+    "Que este 2026 te haya brindado salud 💚 y momentos felices junto a tus seres queridos 👨‍👩‍👧‍👦, de esos que se quedan guardados en la memoria sin esfuerzo 📸. Y si en algo no fue así —si hubo días pesados 🌧️, planes que cambiaron de rumbo 🧭 o cansancio acumulado 😮‍💨—, que este 2027 llegue rebosante de bendiciones 🙏 para ti y tu familia, con paz 🕊️, fuerza 💪, nuevas oportunidades 🌱 y el espacio necesario para soltar lo que ya no suma 🎈.",
+    "Que el nuevo año venga cargado de motivos para reír a carcajadas , abrazarse largo 🤗 y celebrar tanto los logros propios 🏆 como los compartidos 🤝. Que cada meta que te propongas encuentre su camino 🎯, que el trabajo rinda 💼, que el descanso sea real 😴 y que la vida te sorprenda con buenas noticias 💌, brindis sinceros 🥂 y personas que siempre empujen hacia adelante 🚀."
+  ]
+}

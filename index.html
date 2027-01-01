@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07070d">
+  <title>Feliz Año Nuevo 2027</title>
+  <link rel="preload" as="image" href="assets/imagen/portada.jpeg">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="tarjeta" id="tarjeta" data-etapa="bienvenida">
+    <div class="fondo fondo-portada" aria-hidden="true"></div>
+    <div class="fondo fondo-fiesta" aria-hidden="true"></div>
+    <canvas id="fuegos" aria-hidden="true"></canvas>
+    <div class="destello" id="destello" aria-hidden="true"></div>
+
+    <!-- ETAPA 1 -->
+    <section class="etapa activa" id="bienvenida">
+      <div class="contenido">
+        <p class="antetitulo">Año Nuevo</p>
+        <p class="anio">2027</p>
+        <h1 class="frase">Una sorpresa está esperando por ti</h1>
+        <button type="button" class="boton" id="btnComenzar">QUE LA MAGIA COMIENCE</button>
+      </div>
+    </section>
+
+    <!-- Transición -->
+    <section class="etapa" id="transicion" inert>
+      <div class="contenido">
+        <p class="preparando" role="status">Tu mensaje está por llegar…</p>
+      </div>
+    </section>
+
+    <!-- ETAPA 4 -->
+    <section class="etapa" id="mensaje" inert>
+      <div class="contenido">
+        <article class="carta" id="carta">
+          <h2 class="saludo" id="saludo" tabindex="-1"></h2>
+          <div class="texto" id="textoMensaje" aria-live="polite"></div>
+          <button type="button" class="boton secundario" id="btnReiniciar">Volver a comenzar</button>
+        </article>
+      </div>
+    </section>
+
+    <button type="button" class="musica" id="btnMusica" hidden></button>
+    <button type="button" class="efectos" id="btnEfectos" hidden>✨ Activar fuegos</button>
+    <p class="aviso" id="aviso" role="status"></p>
+    <noscript><p class="sin-js">Activa JavaScript para ver tu sorpresa.</p></noscript>
+  </main>
+
+  <audio id="audio" src="assets/audio/musica-2027.mp3" loop preload="auto"></audio>
+  <script src="js/script.js"></script>
+</body>
+</html>
